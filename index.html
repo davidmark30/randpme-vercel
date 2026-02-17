@@ -1,0 +1,1543 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="UTF-8" />
+<meta name="google-site-verification" content="BVOVvV78OHEME7iTskiHnupCdPquOfHEwIxTU24ubQc" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+
+  <title>Random Object Name Generator – Free Online Tool</title>
+
+  <!-- Primary SEO -->
+  <meta name="description" content="Free random object name generator for games, drawing ideas, classroom activities, and brainstorming. Fast, simple, and works offline." />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+  <meta name="googlebot" content="index, follow" />
+  <meta name="bingbot" content="index, follow" />
+  <meta name="author" content="Web Tool" />
+  <meta name="theme-color" content="#d4522a" />
+
+  <!-- Canonical -->
+  <link rel="canonical" href="https://randomobjectgen.vercel.app/" />
+
+  <!-- Hreflang (Global coverage) -->
+  <link rel="alternate" hreflang="x-default" href="https://randomobjectgen.vercel.app/" />
+  <link rel="alternate" hreflang="en" href="https://randomobjectgen.vercel.app/" />
+  <link rel="alternate" hreflang="en-US" href="https://randomobjectgen.vercel.app/" />
+  <link rel="alternate" hreflang="en-GB" href="https://randomobjectgen.vercel.app/" />
+  <link rel="alternate" hreflang="en-PK" href="https://randomobjectgen.vercel.app/" />
+
+  <!-- OpenGraph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Random Object Name Generator" />
+  <meta property="og:description" content="Generate random everyday objects instantly for games, art practice, and creative thinking." />
+  <meta property="og:url" content="https://randomobjectgen.vercel.app/" />
+  <meta property="og:site_name" content="Random Object Generator" />
+  <meta property="og:image" content="https://randomobjectgen.vercel.app/og-image.png" />
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Random Object Name Generator" />
+  <meta name="twitter:description" content="Instant random object generator for learning, games and ideas." />
+  <meta name="twitter:image" content="https://randomobjectgen.vercel.app/og-image.png" />
+
+  <!-- Performance hints -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" crossorigin>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="dns-prefetch" href="//fonts.googleapis.com">
+
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet">
+
+  <!-- Article Schema -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Random Object Name Generator",
+    "description": "Free online random object name generator for games, education, drawing prompts and brainstorming.",
+    "image": "https://randomobjectgen.vercel.app/og-image.png",
+    "author": {
+      "@type": "Organization",
+      "name": "Web Tool"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Random Object Generator",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://randomobjectgen.vercel.app/logo.png"
+      }
+    },
+    "mainEntityOfPage": "https://randomobjectgen.vercel.app/",
+    "datePublished": "2026-02-17T00:00:00+00:00",
+    "dateModified": "2026-02-17T00:00:00+00:00"
+  }
+  </script>
+
+  <!-- Mobile Application Schema -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "MobileApplication",
+    "name": "Random Object Name Generator",
+    "operatingSystem": "Any",
+    "applicationCategory": "EducationalApplication",
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "USD"
+    },
+    "url": "https://randomobjectgen.vercel.app/",
+    "description": "Generate random objects instantly for learning, games, drawing and creative prompts."
+  }
+  </script>
+
+  <style>
+    /* ===========================
+       CSS CUSTOM PROPERTIES
+    =========================== */
+    :root {
+      --bg: #f5f2ec;
+      --surface: #ffffff;
+      --surface-2: #f0ede6;
+      --border: #e2ddd5;
+      --text: #1a1714;
+      --text-muted: #6b6560;
+      --accent: #d4522a;
+      --accent-2: #2a7d4f;
+      --accent-3: #2d5fa6;
+      --accent-warm: #e8a020;
+      --shadow-sm: 0 2px 8px rgba(0,0,0,0.07);
+      --shadow-md: 0 6px 24px rgba(0,0,0,0.10);
+      --shadow-lg: 0 16px 48px rgba(0,0,0,0.13);
+      --radius: 16px;
+      --radius-sm: 10px;
+      --nav-h: 64px;
+      --font-display: 'Syne', sans-serif;
+      --font-body: 'DM Sans', sans-serif;
+    }
+
+    [data-theme="dark"] {
+      --bg: #111009;
+      --surface: #1c1a15;
+      --surface-2: #242018;
+      --border: #302c22;
+      --text: #f0ebe1;
+      --text-muted: #9a9184;
+      --accent: #e06840;
+      --accent-2: #3aaa6a;
+      --accent-3: #5b8fd4;
+      --accent-warm: #f0b030;
+      --shadow-sm: 0 2px 8px rgba(0,0,0,0.3);
+      --shadow-md: 0 6px 24px rgba(0,0,0,0.4);
+      --shadow-lg: 0 16px 48px rgba(0,0,0,0.5);
+    }
+
+    /* ===========================
+       RESET & BASE
+    =========================== */
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: var(--font-body);
+      background: var(--bg);
+      color: var(--text);
+      font-size: 16px;
+      line-height: 1.7;
+      transition: background 0.3s, color 0.3s;
+      overflow-x: hidden;
+    }
+
+    /* ===========================
+       STICKY NAV
+    =========================== */
+    nav {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      height: var(--nav-h);
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      align-items: center;
+      padding: 0 24px;
+      gap: 0;
+      transition: background 0.3s, border-color 0.3s;
+    }
+
+    .nav-logo {
+      font-family: var(--font-display);
+      font-weight: 800;
+      font-size: 1.25rem;
+      color: var(--accent);
+      text-decoration: none;
+      letter-spacing: -0.02em;
+      margin-right: auto;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .nav-logo span {
+      display: inline-block;
+      width: 28px;
+      height: 28px;
+      background: var(--accent);
+      border-radius: 8px;
+      position: relative;
+    }
+
+    .nav-logo span::after {
+      content: '✦';
+      position: absolute;
+      inset: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 14px;
+      color: white;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 4px;
+      list-style: none;
+    }
+
+    .nav-links a {
+      text-decoration: none;
+      color: var(--text-muted);
+      font-size: 0.85rem;
+      font-weight: 500;
+      padding: 6px 12px;
+      border-radius: var(--radius-sm);
+      transition: color 0.2s, background 0.2s;
+    }
+
+    .nav-links a:hover {
+      color: var(--text);
+      background: var(--surface-2);
+    }
+
+    /* Dark mode toggle */
+    .theme-btn {
+      margin-left: 12px;
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      color: var(--text);
+      cursor: pointer;
+      padding: 7px 14px;
+      border-radius: 99px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      font-family: var(--font-body);
+      transition: all 0.2s;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      white-space: nowrap;
+    }
+
+    .theme-btn:hover { background: var(--border); }
+
+    .hamburger {
+      display: none;
+      background: none;
+      border: none;
+      cursor: pointer;
+      color: var(--text);
+      font-size: 1.4rem;
+      margin-left: 8px;
+    }
+
+    /* Mobile nav */
+    @media (max-width: 768px) {
+      .nav-links { display: none; position: absolute; top: var(--nav-h); left: 0; right: 0; background: var(--surface); border-bottom: 1px solid var(--border); padding: 12px 16px; flex-direction: column; align-items: flex-start; }
+      .nav-links.open { display: flex; }
+      .hamburger { display: block; }
+    }
+
+    /* ===========================
+       LAYOUT
+    =========================== */
+    .container {
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    section { padding: 64px 0 0; }
+    section:last-of-type { padding-bottom: 80px; }
+
+    /* ===========================
+       HERO
+    =========================== */
+    .hero {
+      padding: 80px 0 48px;
+      text-align: center;
+      position: relative;
+    }
+
+    .hero-eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 99px;
+      padding: 6px 16px;
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 24px;
+    }
+
+    .hero h1 {
+      font-family: var(--font-display);
+      font-size: clamp(2.4rem, 6vw, 4rem);
+      font-weight: 800;
+      line-height: 1.1;
+      letter-spacing: -0.03em;
+      margin-bottom: 20px;
+    }
+
+    .hero h1 em {
+      font-style: normal;
+      color: var(--accent);
+      position: relative;
+    }
+
+    .hero-sub {
+      font-size: 1.1rem;
+      color: var(--text-muted);
+      max-width: 560px;
+      margin: 0 auto 48px;
+      line-height: 1.75;
+    }
+
+    /* ===========================
+       GENERATOR TOOL CARD
+    =========================== */
+    .tool-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 24px;
+      padding: 40px;
+      box-shadow: var(--shadow-lg);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .tool-card::before {
+      content: '';
+      position: absolute;
+      top: 0; left: 0; right: 0;
+      height: 4px;
+      background: linear-gradient(90deg, var(--accent), var(--accent-warm), var(--accent-2));
+    }
+
+    .tool-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      margin-bottom: 32px;
+      flex-wrap: wrap;
+    }
+
+    .tool-title {
+      font-family: var(--font-display);
+      font-size: 1.3rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+    }
+
+    .tool-controls {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    /* Category dropdown */
+    .cat-select {
+      padding: 8px 36px 8px 14px;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      background: var(--surface-2);
+      color: var(--text);
+      font-family: var(--font-body);
+      font-size: 0.85rem;
+      font-weight: 500;
+      cursor: pointer;
+      appearance: none;
+      -webkit-appearance: none;
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12'%3E%3Cpath fill='%236b6560' d='M6 8L1 3h10z'/%3E%3C/svg%3E");
+      background-repeat: no-repeat;
+      background-position: right 12px center;
+      transition: border-color 0.2s;
+    }
+
+    .cat-select:focus { outline: none; border-color: var(--accent); }
+
+    /* No-repeat checkbox */
+    .no-repeat-label {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.85rem;
+      color: var(--text-muted);
+      cursor: pointer;
+      user-select: none;
+      white-space: nowrap;
+    }
+
+    .no-repeat-label input[type="checkbox"] {
+      width: 16px;
+      height: 16px;
+      accent-color: var(--accent);
+      cursor: pointer;
+    }
+
+    /* Result display */
+    .result-area {
+      background: var(--surface-2);
+      border: 2px dashed var(--border);
+      border-radius: var(--radius);
+      min-height: 140px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 24px;
+      position: relative;
+      transition: border-color 0.3s;
+      overflow: hidden;
+    }
+
+    .result-area.active { border-color: var(--accent); border-style: solid; }
+
+    .result-word {
+      font-family: var(--font-display);
+      font-size: clamp(2.5rem, 8vw, 4.5rem);
+      font-weight: 800;
+      letter-spacing: -0.03em;
+      color: var(--accent);
+      text-align: center;
+      padding: 20px;
+      animation: pop-in 0.35s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    }
+
+    .result-placeholder {
+      color: var(--text-muted);
+      font-size: 1rem;
+      text-align: center;
+    }
+
+    .result-category-badge {
+      position: absolute;
+      top: 12px;
+      right: 12px;
+      background: var(--accent);
+      color: white;
+      font-size: 0.7rem;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      padding: 3px 10px;
+      border-radius: 99px;
+    }
+
+    @keyframes pop-in {
+      0% { transform: scale(0.6) rotate(-3deg); opacity: 0; }
+      60% { transform: scale(1.08) rotate(1deg); }
+      100% { transform: scale(1) rotate(0deg); opacity: 1; }
+    }
+
+    /* Generate button */
+    .generate-btn {
+      width: 100%;
+      padding: 18px;
+      background: var(--accent);
+      color: white;
+      border: none;
+      border-radius: var(--radius-sm);
+      font-family: var(--font-display);
+      font-size: 1.1rem;
+      font-weight: 700;
+      letter-spacing: -0.01em;
+      cursor: pointer;
+      position: relative;
+      overflow: hidden;
+      transition: transform 0.15s, box-shadow 0.2s;
+      box-shadow: 0 4px 16px rgba(212,82,42,0.3);
+    }
+
+    .generate-btn::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(135deg, rgba(255,255,255,0.15) 0%, transparent 60%);
+      pointer-events: none;
+    }
+
+    .generate-btn:hover { transform: translateY(-2px); box-shadow: 0 8px 24px rgba(212,82,42,0.4); }
+    .generate-btn:active { transform: translateY(0); box-shadow: 0 2px 8px rgba(212,82,42,0.3); }
+
+    /* History */
+    .history-section { margin-top: 32px; }
+
+    .history-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 12px;
+    }
+
+    .history-label {
+      font-size: 0.8rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--text-muted);
+    }
+
+    .clear-btn {
+      background: none;
+      border: 1px solid var(--border);
+      color: var(--text-muted);
+      padding: 5px 12px;
+      border-radius: var(--radius-sm);
+      font-size: 0.78rem;
+      font-family: var(--font-body);
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+
+    .clear-btn:hover { border-color: var(--accent); color: var(--accent); }
+
+    .history-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      min-height: 36px;
+    }
+
+    .history-tag {
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      border-radius: 99px;
+      padding: 5px 14px;
+      font-size: 0.85rem;
+      font-weight: 500;
+      color: var(--text);
+      animation: tag-appear 0.25s ease;
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+
+    .history-tag:hover { background: var(--accent); border-color: var(--accent); color: white; }
+
+    .history-empty {
+      color: var(--text-muted);
+      font-size: 0.85rem;
+      font-style: italic;
+    }
+
+    @keyframes tag-appear {
+      from { transform: scale(0.7); opacity: 0; }
+      to { transform: scale(1); opacity: 1; }
+    }
+
+    /* ===========================
+       SECTION CARDS
+    =========================== */
+    .section-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 40px;
+      box-shadow: var(--shadow-sm);
+      margin-bottom: 24px;
+      transition: box-shadow 0.2s;
+    }
+
+    .section-card:hover { box-shadow: var(--shadow-md); }
+
+    .section-card h2 {
+      font-family: var(--font-display);
+      font-size: 1.65rem;
+      font-weight: 700;
+      letter-spacing: -0.03em;
+      margin-bottom: 20px;
+      line-height: 1.2;
+      position: relative;
+      padding-left: 20px;
+    }
+
+    .section-card h2::before {
+      content: '';
+      position: absolute;
+      left: 0;
+      top: 50%;
+      transform: translateY(-50%);
+      width: 4px;
+      height: 60%;
+      background: var(--accent);
+      border-radius: 4px;
+    }
+
+    .section-card p {
+      color: var(--text-muted);
+      margin-bottom: 16px;
+      line-height: 1.8;
+    }
+
+    .section-card p:last-child { margin-bottom: 0; }
+
+    /* Category grid */
+    .category-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 12px;
+      margin: 20px 0;
+    }
+
+    .cat-card {
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      padding: 16px;
+      transition: all 0.2s;
+    }
+
+    .cat-card:hover { transform: translateY(-2px); box-shadow: var(--shadow-sm); border-color: var(--accent); }
+
+    .cat-card-label {
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 8px;
+    }
+
+    .cat-card-items {
+      font-size: 0.88rem;
+      color: var(--text-muted);
+      line-height: 1.6;
+    }
+
+    /* Use cases grid */
+    .use-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 12px;
+      margin-top: 20px;
+    }
+
+    .use-card {
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      padding: 20px;
+      transition: all 0.2s;
+    }
+
+    .use-card:hover { transform: translateY(-3px); box-shadow: var(--shadow-md); }
+
+    .use-icon {
+      font-size: 1.8rem;
+      margin-bottom: 10px;
+      display: block;
+    }
+
+    .use-card h3 {
+      font-family: var(--font-display);
+      font-size: 0.95rem;
+      font-weight: 700;
+      margin-bottom: 6px;
+    }
+
+    .use-card p {
+      font-size: 0.82rem;
+      line-height: 1.6;
+      margin-bottom: 0;
+    }
+
+    /* Examples list */
+    .example-list {
+      list-style: none;
+      margin: 16px 0;
+    }
+
+    .example-list li {
+      padding: 10px 16px;
+      background: var(--surface-2);
+      border-radius: var(--radius-sm);
+      margin-bottom: 8px;
+      font-size: 0.9rem;
+      border-left: 3px solid var(--accent-2);
+      transition: background 0.2s;
+    }
+
+    .example-list li:hover { background: var(--border); }
+
+    .example-list li strong {
+      font-weight: 600;
+      color: var(--accent-2);
+    }
+
+    /* ===========================
+       FEATURED SNIPPET BOX
+    =========================== */
+    .snippet-box {
+      background: linear-gradient(135deg, var(--accent-3) 0%, var(--accent-2) 100%);
+      border-radius: var(--radius);
+      padding: 28px 32px;
+      margin: 24px 0;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .snippet-box::before {
+      content: '"';
+      position: absolute;
+      right: 20px;
+      top: -10px;
+      font-size: 8rem;
+      font-family: var(--font-display);
+      color: rgba(255,255,255,0.12);
+      line-height: 1;
+      pointer-events: none;
+    }
+
+    .snippet-eyebrow {
+      font-size: 0.7rem;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: rgba(255,255,255,0.7);
+      margin-bottom: 10px;
+    }
+
+    .snippet-text {
+      color: white;
+      font-size: 1.05rem;
+      font-weight: 500;
+      line-height: 1.65;
+      margin-bottom: 0;
+    }
+
+    /* ===========================
+       SAFETY LIST
+    =========================== */
+    .safe-list {
+      list-style: none;
+      margin: 16px 0 0;
+    }
+
+    .safe-list li {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      padding: 10px 0;
+      border-bottom: 1px solid var(--border);
+      font-size: 0.9rem;
+      color: var(--text-muted);
+    }
+
+    .safe-list li:last-child { border-bottom: none; }
+
+    .safe-list li::before {
+      content: '✓';
+      color: var(--accent-2);
+      font-weight: 700;
+      font-size: 1rem;
+      flex-shrink: 0;
+      margin-top: 2px;
+    }
+
+    /* ===========================
+       FAQ ACCORDION
+    =========================== */
+    .faq-list {
+      list-style: none;
+      margin-top: 8px;
+    }
+
+    .faq-item {
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      margin-bottom: 10px;
+      overflow: hidden;
+      transition: border-color 0.2s;
+    }
+
+    .faq-item.open { border-color: var(--accent); }
+
+    .faq-question {
+      width: 100%;
+      text-align: left;
+      background: var(--surface-2);
+      border: none;
+      padding: 18px 20px;
+      font-family: var(--font-body);
+      font-size: 0.95rem;
+      font-weight: 500;
+      color: var(--text);
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      transition: background 0.2s;
+    }
+
+    .faq-item.open .faq-question { background: var(--surface); color: var(--accent); }
+
+    .faq-icon {
+      width: 22px;
+      height: 22px;
+      border-radius: 50%;
+      background: var(--border);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1rem;
+      font-weight: 700;
+      flex-shrink: 0;
+      transition: transform 0.3s, background 0.2s;
+      line-height: 1;
+    }
+
+    .faq-item.open .faq-icon {
+      transform: rotate(45deg);
+      background: var(--accent);
+      color: white;
+    }
+
+    .faq-answer {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.4s cubic-bezier(0.4, 0, 0.2, 1), padding 0.3s;
+      padding: 0 20px;
+      background: var(--surface);
+    }
+
+    .faq-item.open .faq-answer {
+      max-height: 400px;
+      padding: 20px;
+    }
+
+    .faq-answer p {
+      color: var(--text-muted);
+      font-size: 0.9rem;
+      line-height: 1.8;
+      margin: 0;
+    }
+
+    /* ===========================
+       HOW IT WORKS STEPS
+    =========================== */
+    .steps-list {
+      list-style: none;
+      counter-reset: steps;
+      margin-top: 20px;
+    }
+
+    .step-item {
+      counter-increment: steps;
+      display: flex;
+      gap: 16px;
+      margin-bottom: 20px;
+      align-items: flex-start;
+    }
+
+    .step-num {
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      background: var(--accent);
+      color: white;
+      font-family: var(--font-display);
+      font-weight: 800;
+      font-size: 0.9rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .step-body h3 {
+      font-family: var(--font-display);
+      font-size: 1rem;
+      font-weight: 700;
+      margin-bottom: 4px;
+    }
+
+    .step-body p {
+      font-size: 0.88rem;
+      color: var(--text-muted);
+      line-height: 1.7;
+      margin: 0;
+    }
+
+    /* ===========================
+       SECTION SEPARATOR
+    =========================== */
+    .sep {
+      height: 1px;
+      background: linear-gradient(90deg, transparent, var(--border), transparent);
+      margin: 48px 0;
+    }
+
+    /* ===========================
+       FOOTER
+    =========================== */
+    footer {
+      border-top: 1px solid var(--border);
+      background: var(--surface);
+      padding: 32px 24px;
+      text-align: center;
+      color: var(--text-muted);
+      font-size: 0.82rem;
+    }
+
+    footer strong { color: var(--accent); font-family: var(--font-display); }
+
+    /* ===========================
+       SCROLL ANIMATIONS
+    =========================== */
+    .reveal {
+      opacity: 0;
+      transform: translateY(24px);
+      transition: opacity 0.6s ease, transform 0.6s ease;
+    }
+
+    .reveal.visible {
+      opacity: 1;
+      transform: none;
+    }
+
+    /* ===========================
+       RESPONSIVE
+    =========================== */
+    @media (max-width: 600px) {
+      .tool-card { padding: 24px 20px; }
+      .section-card { padding: 28px 20px; }
+      .tool-header { flex-direction: column; align-items: flex-start; }
+      .snippet-box { padding: 22px 22px; }
+      .section-card h2 { font-size: 1.3rem; }
+    }
+
+    /* Pulse ring for generate button */
+    .generate-btn .pulse {
+      position: absolute;
+      inset: 0;
+      border-radius: var(--radius-sm);
+      animation: pulse-ring 1.5s ease-out forwards;
+      background: rgba(255,255,255,0.3);
+      pointer-events: none;
+    }
+
+    @keyframes pulse-ring {
+      0% { opacity: 1; transform: scale(1); }
+      100% { opacity: 0; transform: scale(1.04); }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- ========================
+       STICKY NAV
+  ========================= -->
+  <nav role="navigation" aria-label="Main navigation">
+    <a href="#top" class="nav-logo">
+      <span aria-hidden="true"></span>
+      ObjectSpark
+    </a>
+    <ul class="nav-links" id="navLinks" role="list">
+      <li><a href="#tool">Tool</a></li>
+      <li><a href="#how-it-works">How it Works</a></li>
+      <li><a href="#data-sources">Data Sources</a></li>
+      <li><a href="#use-cases">Use Cases</a></li>
+      <li><a href="#safety">Safety</a></li>
+      <li><a href="#faq">FAQ</a></li>
+    </ul>
+    <button class="theme-btn" id="themeToggle" aria-label="Toggle dark mode">
+      <span id="themeIcon">🌙</span>
+      <span id="themeLabel">Dark</span>
+    </button>
+    <button class="hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false">☰</button>
+  </nav>
+
+  <!-- ========================
+       HERO
+  ========================= -->
+  <div id="top">
+    <div class="container">
+      <header class="hero">
+        <div class="hero-eyebrow">✦ Free Tool &nbsp;·&nbsp; No Sign-up &nbsp;·&nbsp; Works Offline</div>
+        <h1>Random <em>Object</em> Name Generator</h1>
+        <p class="hero-sub">You open a simple page and press a button. A word shows up like "ladder" or "teacup". You press again and get "magnet". The results change every time and you start thinking of new uses right away.</p>
+      </header>
+    </div>
+  </div>
+
+  <main class="container">
+
+    <!-- ========================
+         TOOL SECTION
+    ========================= -->
+    <section id="tool" aria-labelledby="tool-heading">
+      <div class="tool-card reveal">
+        <div class="tool-header">
+          <h2 class="tool-title" id="tool-heading">🎲 Generate an Object</h2>
+          <div class="tool-controls">
+            <label for="categorySelect" class="sr-only">Category</label>
+            <select class="cat-select" id="categorySelect" aria-label="Select object category">
+              <option value="all">All Categories</option>
+              <option value="household">🏠 Household</option>
+              <option value="school">📚 School</option>
+              <option value="outdoor">🌿 Outdoor</option>
+              <option value="workshop">🔧 Workshop</option>
+              <option value="electronics">⚡ Electronics</option>
+            </select>
+            <label class="no-repeat-label" for="noRepeat">
+              <input type="checkbox" id="noRepeat" aria-label="No repeat mode" />
+              No Repeat
+            </label>
+          </div>
+        </div>
+
+        <!-- Result Area -->
+        <div class="result-area" id="resultArea" aria-live="polite" aria-label="Generated object result">
+          <p class="result-placeholder" id="resultPlaceholder">Click the button below to generate an object ↓</p>
+          <p class="result-word" id="resultWord" style="display:none;"></p>
+          <span class="result-category-badge" id="resultBadge" style="display:none;"></span>
+        </div>
+
+        <!-- Generate Button -->
+        <button class="generate-btn" id="generateBtn" aria-label="Generate random object">
+          ✦ Generate Object
+        </button>
+
+        <!-- History -->
+        <div class="history-section">
+          <div class="history-header">
+            <span class="history-label">Recent Objects (last 10)</span>
+            <button class="clear-btn" id="clearHistoryBtn" aria-label="Clear history">Clear History</button>
+          </div>
+          <div class="history-list" id="historyList" aria-label="History of generated objects" role="list">
+            <span class="history-empty" id="historyEmpty">No objects generated yet.</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="sep"></div>
+
+    <!-- ========================
+         HOW IT WORKS
+    ========================= -->
+    <section id="how-it-works" aria-labelledby="how-heading">
+      <div class="section-card reveal">
+        <h2 id="how-heading">How does a random object name generator work?</h2>
+        <p>A <a href="https://randomobjectgenerator.io/" target="_blank">random object name generator</a> works by selecting one item from a predefined object list using a pseudorandom number generator. The number decides the position of the object inside the list.</p>
+
+        <ol class="steps-list" aria-label="How the generator works step by step">
+          <li class="step-item">
+            <div class="step-num" aria-hidden="true">1</div>
+            <div class="step-body">
+              <h3>Store Object Nouns</h3>
+              <p>The system stores many object nouns in a database or a text array. Examples include chair, spoon, mirror, pillow, notebook, and helmet. Each item has an index number.</p>
+            </div>
+          </li>
+          <li class="step-item">
+            <div class="step-num" aria-hidden="true">2</div>
+            <div class="step-body">
+              <h3>Generate a Number</h3>
+              <p>The program creates a number. It uses a seed value so the pattern does not repeat in a simple way. Because of this, results feel unpredictable.</p>
+            </div>
+          </li>
+          <li class="step-item">
+            <div class="step-num" aria-hidden="true">3</div>
+            <div class="step-body">
+              <h3>Match &amp; Display</h3>
+              <p>The software matches the number to the list position. Then it prints the object name on the screen. The process takes less than one second — even slow devices run it easily.</p>
+            </div>
+          </li>
+          <li class="step-item">
+            <div class="step-num" aria-hidden="true">4</div>
+            <div class="step-body">
+              <h3>Browser or Server</h3>
+              <p>Many tools run inside a browser using JavaScript. Others use a server request through HTTP and return JSON text. Both methods give similar results.</p>
+            </div>
+          </li>
+        </ol>
+
+        <div class="snippet-box" role="note" aria-label="Featured answer">
+          <p class="snippet-eyebrow">⚡ Featured Snippet Answer</p>
+          <p class="snippet-text">A random object name generator selects a word from a stored object list using a pseudorandom number so each click returns a different everyday item.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================
+         DATA SOURCES
+    ========================= -->
+    <section id="data-sources" aria-labelledby="data-heading">
+      <div class="section-card reveal">
+        <h2 id="data-heading">What data sources does it use?</h2>
+        <p>The data source is a curated noun dataset focused on physical objects. The list normally avoids abstract terms and keeps only tangible items.</p>
+
+        <div class="category-grid" role="list" aria-label="Object categories">
+          <div class="cat-card" role="listitem">
+            <div class="cat-card-label">🏠 Household</div>
+            <div class="cat-card-items">cup, sofa, fork, curtain, lamp, kettle, pillow</div>
+          </div>
+          <div class="cat-card" role="listitem">
+            <div class="cat-card-label">📚 School</div>
+            <div class="cat-card-items">pencil, eraser, ruler, backpack, notebook, marker</div>
+          </div>
+          <div class="cat-card" role="listitem">
+            <div class="cat-card-label">🌿 Outdoor</div>
+            <div class="cat-card-items">bicycle, shovel, lantern, rope, tent, compass</div>
+          </div>
+          <div class="cat-card" role="listitem">
+            <div class="cat-card-label">🔧 Workshop</div>
+            <div class="cat-card-items">hammer, wrench, nail, tape, clamp, saw, chisel</div>
+          </div>
+          <div class="cat-card" role="listitem">
+            <div class="cat-card-label">⚡ Electronics</div>
+            <div class="cat-card-items">keyboard, speaker, cable, battery, remote, router</div>
+          </div>
+        </div>
+
+        <p>Developers usually clean the list before use. Duplicate words get removed. Plural forms like chairs become chair. Capital letters become lowercase for consistency. Lists usually contain between 200 and 5,000 objects. A larger list reduces repetition frequency.</p>
+        <p>Many educational tools use open datasets from vocabulary libraries. Because of this, the words stay simple and suitable for students. Meanwhile, teachers often prefer controlled lists so students only receive safe classroom terms.</p>
+      </div>
+    </section>
+
+    <!-- ========================
+         USE CASES
+    ========================= -->
+    <section id="use-cases" aria-labelledby="use-heading">
+      <div class="section-card reveal">
+        <h2 id="use-heading">How can you use it for games, learning, art, and ideas?</h2>
+        <p>You can use the generator to create a task prompt instantly. The first object becomes the rule for the activity.</p>
+
+        <div class="use-grid" role="list" aria-label="Use case categories">
+          <div class="use-card" role="listitem">
+            <span class="use-icon" aria-hidden="true">🎮</span>
+            <h3>Games</h3>
+            <p>Players must act, draw, or explain the object. Supports party games, classroom games, and language games.</p>
+          </div>
+          <div class="use-card" role="listitem">
+            <span class="use-icon" aria-hidden="true">📖</span>
+            <h3>Learning</h3>
+            <p>Teachers get instant material. Vocabulary lessons use one object per student. Students form sentences around it.</p>
+          </div>
+          <div class="use-card" role="listitem">
+            <span class="use-icon" aria-hidden="true">🎨</span>
+            <h3>Art</h3>
+            <p>Art students use the object as a sketch reference. Daily sketch routines often require random prompts.</p>
+          </div>
+          <div class="use-card" role="listitem">
+            <span class="use-icon" aria-hidden="true">💡</span>
+            <h3>Brainstorming</h3>
+            <p>Generate 3 objects and combine them into a product idea. Example: lamp + wheel + backpack = portable light device.</p>
+          </div>
+        </div>
+
+        <ul class="example-list" aria-label="Example activities">
+          <li><strong>Drawing challenge:</strong> draw the generated object</li>
+          <li><strong>Guessing game:</strong> describe the object without naming it</li>
+          <li><strong>Acting game:</strong> mime the object for others to guess</li>
+          <li><strong>Memory game:</strong> remember 5 consecutively generated objects</li>
+          <li><strong>Writing class:</strong> write a 5-sentence story using the generated word</li>
+        </ul>
+
+        <div class="snippet-box" role="note" aria-label="People also ask answer">
+          <p class="snippet-eyebrow">💬 People Also Ask</p>
+          <p class="snippet-text">A <a href="https://randomobjectgenerat.pages.dev/" target="_blank">random object</a> generator helps learning by giving instant vocabulary prompts for speaking, writing, and memory practice.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================
+         SAFETY
+    ========================= -->
+    <section id="safety" aria-labelledby="safety-heading">
+      <div class="section-card reveal">
+        <h2 id="safety-heading">Is it free and safe to use?</h2>
+        <p>Most generators are free because they use a static word list and simple scripts. The server cost stays minimal. Therefore, websites rarely charge users. Safety depends on whether the tool collects data. Many do not store anything because no login exists.</p>
+
+        <ul class="safe-list" aria-label="Safety features list">
+          <li>No personal input fields required</li>
+          <li>No tracking cookies beyond basic analytics</li>
+          <li>No downloads required — runs entirely in browser</li>
+          <li>No special permissions requested</li>
+          <li>Works offline after the initial page load</li>
+          <li>Script runs under 50KB — does not slow devices</li>
+        </ul>
+
+        <p>If the page works offline after loading, then no ongoing communication happens. That reduces risk further. Meanwhile, school versions remove unsafe categories. So children only receive neutral objects like book or apple. Because of the simple logic, errors remain rare.</p>
+      </div>
+    </section>
+
+    <div class="sep"></div>
+
+    <!-- ========================
+         FAQ ACCORDION
+    ========================= -->
+    <section id="faq" aria-labelledby="faq-heading">
+      <div class="section-card reveal">
+        <h2 id="faq-heading">Frequently Asked Questions</h2>
+
+        <ul class="faq-list" aria-label="Frequently asked questions">
+          <li class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              What is the purpose of a random object generator?
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer" role="region">
+              <p>The main purpose is to provide instant prompts for activities without preparation. Teachers use it for vocabulary practice, artists use it for drawing tasks, and players use it for party games. Because the results change every time, users avoid repetition. It also helps attention exercises because the brain reacts to unexpected input. Students can practice sentence building, spelling, and pronunciation using each generated object. Meanwhile, creative workers use it to break thinking blocks by forcing new combinations. The tool removes planning effort and speeds up activity setup.</p>
+            </div>
+          </li>
+          <li class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              Can students use it in classroom learning?
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer" role="region">
+              <p>Yes, students can use it safely in classroom learning when the word list is filtered for simple objects. Teachers assign each student a generated item and ask them to write, draw, or speak about it. This builds vocabulary recognition and sentence structure skills. Because each learner receives a different object, participation increases. The teacher does not need to prepare flashcards. The tool also helps group work. Students compare objects and classify them into categories such as kitchen items, school items, or outdoor items.</p>
+            </div>
+          </li>
+          <li class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              Does it repeat the same objects often?
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer" role="region">
+              <p>Repetition depends on list size and number generation. A list with 1,000 objects repeats less often than a list with 100 objects. However, a pseudorandom number still allows occasional repeats because randomness includes repetition probability. Many tools prevent immediate repeats by storing the last result temporarily. Therefore, the next click produces a different object. Over long sessions, repeats still occur naturally. This behavior matches statistical randomness rather than error. You can also enable the "No Repeat" checkbox above to prevent consecutive repeats entirely.</p>
+            </div>
+          </li>
+          <li class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              Do I need internet to use it?
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer" role="region">
+              <p>Some tools require internet only once to load the page. After loading, the script runs locally and keeps generating words. Others request a new word from a server each click and therefore need connection. You can test by turning off internet after the first load. If the generator continues working, then it uses a local list. Offline versions are common in educational sites because classrooms often have unstable connections. This tool runs entirely in your browser and works fully offline after the first load.</p>
+            </div>
+          </li>
+          <li class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              Can it help with creative blocks?
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer" role="region">
+              <p>Yes, it helps by forcing the brain to react to an unexpected item. When a person sees an object like "thermos" or "ladder," they must connect it to the current task. This triggers associative thinking. Writers build stories around the object, artists sketch it, and designers combine multiple objects into concepts. The method works because the mind stops repeating familiar ideas. Instead, it handles a new prompt each time, which encourages fresh output without long planning time.</p>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ========================
+       FOOTER
+  ========================= -->
+  <footer>
+    <p><strong>ObjectSpark</strong> — A free, fast random object name generator. No sign-up. No tracking. Pure creativity.</p>
+    <p style="margin-top:8px;">Works offline · Mobile friendly · Safe for classrooms</p>
+  </footer>
+
+  <!-- ========================
+       JAVASCRIPT
+  ========================= -->
+  <script>
+    /* =====================
+       OBJECT DATA
+    ===================== */
+    const OBJECTS = {
+      household: [
+        "cup","mug","sofa","couch","fork","spoon","plate","bowl","curtain","mirror",
+        "pillow","blanket","lamp","candle","vase","clock","frame","chair","table","drawer",
+        "kettle","pan","pot","tray","bottle","lid","shelf","bin","broom","mop",
+        "towel","sponge","soap","brush","comb","hook","nail","basket","box","jar"
+      ],
+      school: [
+        "pencil","eraser","ruler","backpack","notebook","marker","pen","highlighter",
+        "scissors","glue","stapler","binder","folder","tape","compass","protractor",
+        "calculator","dictionary","flashcard","textbook","whiteboard","chalk","crayon",
+        "sharpener","sticky note","index card","portfolio","clipboard","locker","lunch box"
+      ],
+      outdoor: [
+        "bicycle","shovel","lantern","rope","tent","compass","axe","canteen","map",
+        "boot","glove","hat","rake","hose","wheelbarrow","ladder","fence","gate","flag",
+        "bucket","net","hammock","kayak","paddle","helmet","goggles","whistle","torch",
+        "tarp","stake","mallet","binoculars","thermometer","sundial","weathervane"
+      ],
+      workshop: [
+        "hammer","wrench","nail","tape measure","clamp","saw","chisel","drill","level",
+        "screwdriver","pliers","sandpaper","bolt","nut","washer","glue gun","file","vise",
+        "workbench","toolbox","paintbrush","roller","ladder","trowel","caulk gun","jack",
+        "blowtorch","grinder","soldering iron","wire","cable tie","pulley","gear","spring"
+      ],
+      electronics: [
+        "keyboard","speaker","cable","battery","remote","router","monitor","mouse",
+        "headphones","microphone","charger","USB drive","hard drive","webcam","projector",
+        "thermostat","alarm","sensor","switch","relay","circuit board","resistor","LED",
+        "camera","tablet","smartwatch","radio","receiver","antenna","transformer","capacitor"
+      ]
+    };
+
+    const ALL_OBJECTS = Object.entries(OBJECTS).flatMap(([cat, items]) =>
+      items.map(item => ({ word: item, category: cat }))
+    );
+
+    /* =====================
+       STATE
+    ===================== */
+    let history = [];
+    let usedInSession = new Set();
+    let lastWord = null;
+
+    /* =====================
+       DOM REFS
+    ===================== */
+    const generateBtn  = document.getElementById('generateBtn');
+    const resultArea   = document.getElementById('resultArea');
+    const resultWord   = document.getElementById('resultWord');
+    const resultBadge  = document.getElementById('resultBadge');
+    const placeholder  = document.getElementById('resultPlaceholder');
+    const categorySelect = document.getElementById('categorySelect');
+    const noRepeat     = document.getElementById('noRepeat');
+    const historyList  = document.getElementById('historyList');
+    const historyEmpty = document.getElementById('historyEmpty');
+    const clearHistBtn = document.getElementById('clearHistoryBtn');
+
+    const CATEGORY_LABELS = {
+      household: '🏠 Household',
+      school:    '📚 School',
+      outdoor:   '🌿 Outdoor',
+      workshop:  '🔧 Workshop',
+      electronics:'⚡ Electronics'
+    };
+
+    /* =====================
+       GENERATE LOGIC
+    ===================== */
+    function getPool() {
+      const cat = categorySelect.value;
+      if (cat === 'all') return ALL_OBJECTS;
+      return OBJECTS[cat].map(w => ({ word: w, category: cat }));
+    }
+
+    function generate() {
+      let pool = getPool();
+
+      if (noRepeat.checked) {
+        let available = pool.filter(o => !usedInSession.has(o.word));
+        if (available.length === 0) {
+          usedInSession.clear();
+          available = pool;
+        }
+        pool = available;
+      }
+
+      // Prevent immediate repeat of same word (always)
+      let candidates = pool.filter(o => o.word !== lastWord);
+      if (candidates.length === 0) candidates = pool;
+
+      const pick = candidates[Math.floor(Math.random() * candidates.length)];
+
+      lastWord = pick.word;
+      usedInSession.add(pick.word);
+
+      // Display result
+      placeholder.style.display = 'none';
+      resultWord.style.display = 'block';
+      resultBadge.style.display = 'block';
+
+      resultArea.classList.add('active');
+
+      // Re-trigger animation
+      resultWord.style.animation = 'none';
+      resultWord.offsetHeight; // reflow
+      resultWord.style.animation = '';
+
+      resultWord.textContent = pick.word;
+      resultBadge.textContent = CATEGORY_LABELS[pick.category] || pick.category;
+
+      // Pulse effect on button
+      const pulse = document.createElement('span');
+      pulse.className = 'pulse';
+      generateBtn.appendChild(pulse);
+      setTimeout(() => pulse.remove(), 700);
+
+      // Add to history
+      addToHistory(pick.word, pick.category);
+    }
+
+    /* =====================
+       HISTORY
+    ===================== */
+    function addToHistory(word, cat) {
+      // Remove if exists
+      history = history.filter(h => h.word !== word);
+      history.unshift({ word, cat });
+      if (history.length > 10) history.pop();
+      renderHistory();
+    }
+
+    function renderHistory() {
+      historyList.innerHTML = '';
+
+      if (history.length === 0) {
+        historyList.appendChild(historyEmpty);
+        historyEmpty.style.display = '';
+        return;
+      }
+
+      history.forEach(({ word, cat }) => {
+        const tag = document.createElement('button');
+        tag.className = 'history-tag';
+        tag.textContent = word;
+        tag.setAttribute('role', 'listitem');
+        tag.setAttribute('title', `Category: ${cat}. Click to re-display.`);
+        tag.addEventListener('click', () => {
+          placeholder.style.display = 'none';
+          resultWord.style.display = 'block';
+          resultBadge.style.display = 'block';
+          resultArea.classList.add('active');
+
+          resultWord.style.animation = 'none';
+          resultWord.offsetHeight;
+          resultWord.style.animation = '';
+
+          resultWord.textContent = word;
+          resultBadge.textContent = CATEGORY_LABELS[cat] || cat;
+        });
+        historyList.appendChild(tag);
+      });
+    }
+
+    generateBtn.addEventListener('click', generate);
+
+    clearHistBtn.addEventListener('click', () => {
+      history = [];
+      usedInSession.clear();
+      lastWord = null;
+      historyList.innerHTML = '';
+      historyEmpty.style.display = '';
+      historyList.appendChild(historyEmpty);
+    });
+
+    // Reset no-repeat pool when category changes
+    categorySelect.addEventListener('change', () => {
+      usedInSession.clear();
+    });
+
+    /* =====================
+       DARK MODE TOGGLE
+    ===================== */
+    const themeToggle  = document.getElementById('themeToggle');
+    const themeIcon    = document.getElementById('themeIcon');
+    const themeLabel   = document.getElementById('themeLabel');
+    const html         = document.documentElement;
+
+    function applyTheme(dark) {
+      html.setAttribute('data-theme', dark ? 'dark' : 'light');
+      themeIcon.textContent  = dark ? '☀️' : '🌙';
+      themeLabel.textContent = dark ? 'Light' : 'Dark';
+      try { localStorage.setItem('objectspark-theme', dark ? 'dark' : 'light'); } catch(e) {}
+    }
+
+    // Load saved preference
+    (function() {
+      let saved = null;
+      try { saved = localStorage.getItem('objectspark-theme'); } catch(e) {}
+      if (!saved) saved = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+      applyTheme(saved === 'dark');
+    })();
+
+    themeToggle.addEventListener('click', () => {
+      applyTheme(html.getAttribute('data-theme') !== 'dark');
+    });
+
+    /* =====================
+       HAMBURGER MENU
+    ===================== */
+    const hamburger = document.getElementById('hamburger');
+    const navLinks  = document.getElementById('navLinks');
+
+    hamburger.addEventListener('click', () => {
+      const open = navLinks.classList.toggle('open');
+      hamburger.setAttribute('aria-expanded', open);
+      hamburger.textContent = open ? '✕' : '☰';
+    });
+
+    navLinks.querySelectorAll('a').forEach(a =>
+      a.addEventListener('click', () => {
+        navLinks.classList.remove('open');
+        hamburger.setAttribute('aria-expanded', false);
+        hamburger.textContent = '☰';
+      })
+    );
+
+    /* =====================
+       FAQ ACCORDION
+    ===================== */
+    document.querySelectorAll('.faq-question').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const item = btn.closest('.faq-item');
+        const isOpen = item.classList.contains('open');
+
+        // Close all
+        document.querySelectorAll('.faq-item.open').forEach(el => {
+          el.classList.remove('open');
+          el.querySelector('.faq-question').setAttribute('aria-expanded', 'false');
+        });
+
+        if (!isOpen) {
+          item.classList.add('open');
+          btn.setAttribute('aria-expanded', 'true');
+        }
+      });
+    });
+
+    /* =====================
+       SCROLL REVEAL
+    ===================== */
+    const reveals = document.querySelectorAll('.reveal');
+
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.08, rootMargin: '0px 0px -40px 0px' });
+
+    reveals.forEach(el => observer.observe(el));
+
+    /* =====================
+       KEYBOARD: Enter triggers generate
+    ===================== */
+    document.addEventListener('keydown', e => {
+      if ((e.key === 'Enter' || e.key === ' ') && document.activeElement === generateBtn) {
+        generate();
+      }
+    });
+  </script>
+</body>
+</html>

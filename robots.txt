@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://randomobjectgen.vercel.app/sitemap.xml
+Host: https://randomobjectgen.vercel.app

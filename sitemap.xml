@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset
+ xmlns="https://www.sitemaps.org/schemas/sitemap/0.9"
+ xmlns:xhtml="https://www.w3.org/1999/xhtml">
+
+  <url>
+    <loc>https://randomobjectgen.vercel.app/</loc>
+
+    <!-- hreflang support -->
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://randomobjectgen.vercel.app/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://randomobjectgen.vercel.app/"/>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://randomobjectgen.vercel.app/"/>
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://randomobjectgen.vercel.app/"/>
+    <xhtml:link rel="alternate" hreflang="en-PK" href="https://randomobjectgen.vercel.app/"/>
+
+    <lastmod>2026-02-17T00:00:00+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+  </url>
+
+</urlset>
